@@ -25,12 +25,12 @@ Donor
 
 Reviewer
 * open offer
-* start review (review status should change in donor app)
-* open item (should not be able to enter transport details)
+* start review (review status should change in donor app, should not be able to enter transport details)
+* open item
 * pick item type (should populate accept tab)
 * add component
 * remove component
-* accept item (should display validation errors)
+* accept item
 * fill out component details
 * accept item (should display accepted in item list in reviewer and donor app)
 * change to logistics tab and complete (donor app should show review complete notification and offer status should change on offer details page)
